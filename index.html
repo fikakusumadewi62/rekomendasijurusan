@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Game Pemetaan Karakteristik & Peluang SNBT</title>
+
+    <!-- File CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER WEBSITE -->
+    <header class="game-header">
+        <span class="badge">SIDE-TABS FOLDER KATEGORI</span>
+
+        <h1>DIAGNOSTIK KEPRIBADIAN & PELUANG SNBT</h1>
+
+        <p>
+            Pilih karakteristik kepribadianmu berdasarkan kategori
+            di sebelah kiri!
+        </p>
+    </header>
+
+
+    <!-- KONTEN UTAMA WEBSITE -->
+    <main class="container">
+
+
+        <!-- ====================================== -->
+        <!-- HALAMAN 1: FUNGSI & TUJUAN WEBSITE     -->
+        <!-- ====================================== -->
+
+        <section class="page-step active" id="page1">
+
+            <div class="card-box">
+
+                <h2>🌐 Fungsi & Tujuan Pembuatan Web Ini</h2>
+
+                <p class="instruction-sub"
+                    style="line-height: 1.7; margin-bottom: 20px;">
+
+                    Website <strong>"Diagnostik Kepribadian & Peluang SNBT"</strong>
+                    dibuat untuk membantu siswa dan siswi lulusan SMA/SMK
+                    sederajat yang masih bingung dalam menentukan jurusan kuliah.
+
+                    Melalui website ini, pengguna dapat mengenali potensi diri
+                    sekaligus memperoleh gambaran jurusan yang sesuai dengan
+                    kemampuan akademik, minat, hobi, kepribadian, dan pengalaman
+                    yang dimiliki.
+
+                </p>
+
+
+                <!-- DAFTAR TUJUAN WEBSITE -->
+                <ul style="
+                    margin-left: 20px;
+                    font-size: 0.88rem;
+                    color: var(--text-main);
+                    display: flex;
+                    flex-direction: column;
+                    gap: 12px;
+                    margin-bottom: 25px;
+                    font-weight: 600;
+                ">
+
+                    <li>
+                        <strong>Membantu Menentukan Jurusan Kuliah:</strong>
+                        Memberikan rekomendasi jurusan berdasarkan nilai SNBT
+                        dari hasil try out maupun pengalaman mengikuti SNBT
+                        pada tahun sebelumnya.
+                    </li>
+
+                    <li>
+                        <strong>Memberikan Gambaran Peluang SNBT:</strong>
+                        Membantu pengguna memperkirakan kesesuaian nilai
+                        yang dimiliki dengan pilihan program studi dan
+                        perguruan tinggi sebagai bahan pertimbangan.
+                    </li>
+
+                    <li>
+                        <strong>Mengenali Kepribadian dan Potensi Diri:</strong>
+                        Mempertimbangkan karakteristik kepribadian pengguna
+                        agar jurusan yang dipilih sesuai dengan kecenderungan
+                        dan potensi yang dimiliki.
+                    </li>
+
+                    <li>
+                        <strong>Menyesuaikan Jurusan dengan Hobi dan Minat:</strong>
+                        Membantu pengguna menemukan bidang pendidikan
+                        yang sesuai dengan hal-hal yang disukai.
+                    </li>
+
+                    <li>
+                        <strong>Mempertimbangkan Pengalaman Pribadi:</strong>
+                        Menggunakan pengalaman dan aktivitas yang pernah
+                        dilakukan sebagai pertimbangan tambahan dalam
+                        mengenali bidang yang paling diminati.
+                    </li>
+
+                    <li>
+                        <strong>Meningkatkan Keyakinan dalam Memilih Jurusan:</strong>
+                        Memberikan gambaran dan referensi yang lebih terarah
+                        agar siswa dan siswi lebih percaya diri dalam
+                        menentukan pilihan pendidikan untuk masa depan.
+                    </li>
+
+                </ul>
+
+
+                <!-- PENUTUP HALAMAN 1 -->
+                <p class="instruction-sub"
+                    style="line-height: 1.6; margin-bottom: 20px;">
+
+                    Dengan menggabungkan nilai akademik, kepribadian, hobi,
+                    minat, dan pengalaman, website ini diharapkan dapat menjadi
+                    media pendukung bagi calon mahasiswa dalam memilih jurusan
+                    yang lebih sesuai dengan dirinya.
+
+                    Hasil rekomendasi merupakan bahan pertimbangan dan
+                    bukan jaminan kelulusan SNBT.
+
+                </p>
+
+
+                <button class="btn-next" onclick="goToPage2()">
+                    MULAI KE KALKULATOR & PEMETAAN ➔
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================== -->
+        <!-- HALAMAN 2: INPUT DATA & NILAI UTBK     -->
+        <!-- ====================================== -->
+
+        <section class="page-step hidden" id="page2">
+
+            <div class="card-box">
+
+                <div class="step-header-flex">
+
+                    <h2>Langkah 1: Masukkan Data & Skor UTBK Kamu</h2>
+
+                    <button class="btn-back" onclick="goToPage1()">
+                        ⬅ Kembali
+                    </button>
+
+                </div>
+
+
+                <!-- FORM INPUT DATA -->
+                <div class="form-grid" style="margin-top: 15px;">
+
+                    <div class="input-group">
+                        <label>Nama Lengkap:</label>
+
+                        <input
+                            type="text"
+                            id="inputNama"
+                            placeholder="Contoh: Salsabila"
+                        >
+                    </div>
+
+
+                    <div class="input-group">
+                        <label>Skor TPS (200 - 1000):</label>
+
+                        <input
+                            type="number"
+                            id="inputTps"
+                            placeholder="Contoh: 710"
+                        >
+                    </div>
+
+
+                    <div class="input-group">
+                        <label>Skor Literasi (200 - 1000):</label>
+
+                        <input
+                            type="number"
+                            id="inputLit"
+                            placeholder="Contoh: 690"
+                        >
+                    </div>
+
+                </div>
+
+
+                <button class="btn-next" onclick="goToPage3()">
+                    LANJUT PILIH KARTU KEPRIBADIAN ➔
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================== -->
+        <!-- HALAMAN 3: PEMILIHAN KARAKTERISTIK     -->
+        <!-- ====================================== -->
+
+        <section class="page-step hidden" id="page3">
+
+            <div class="card-box folder-wrapper">
+
+                <div class="step-header-flex">
+
+                    <h2>
+                        Langkah 2: Pilih Karakteristik Berdasarkan Kategori
+                    </h2>
+
+                    <button class="btn-back" onclick="goToPage2()">
+                        ⬅ Kembali
+                    </button>
+
+                </div>
+
+
+                <p class="instruction-sub">
+                    Pilih kategori di sebelah kiri, lalu klik kartu
+                    karakteristik yang sesuai dengan dirimu:
+                </p>
+
+
+                <!-- SIDEBAR DAN KONTEN KATEGORI -->
+                <div class="side-folder-layout">
+
+                    <div
+                        class="category-sidebar"
+                        id="categorySidebar">
+                    </div>
+
+                    <div
+                        class="category-content-area"
+                        id="categoryContentArea">
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="btn-next"
+                    style="margin-top: 20px;"
+                    onclick="generateResult()">
+
+                    ⚡ ANALISIS & LIHAT HASIL SNBT ⚡
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================== -->
+        <!-- HALAMAN 4: HASIL & REKOMENDASI JURUSAN -->
+        <!-- ====================================== -->
+
+        <section class="page-step hidden" id="page4">
+
+            <div class="card-box result-box-container">
+
+                <div class="step-header-flex">
+
+                    <h2>
+                        Langkah 3: Kartu Hasil & Rekomendasi Jurusanmu
+                    </h2>
+
+                    <button class="btn-back" onclick="goToPage3()">
+                        ⬅ Pilih Ulang Kartu
+                    </button>
+
+                </div>
+
+
+                <!-- KARTU HASIL ANALISIS -->
+                <div class="legendary-card">
+
+
+                    <!-- HEADER KARTU -->
+                    <div class="card-header">
+
+                        <span
+                            class="rarity-tag"
+                            id="resStatusBadge">
+
+                            STATUS AMAN
+
+                        </span>
+
+                        <span
+                            class="score-pill"
+                            id="resAvgScore">
+
+                            Rata-rata: 0
+
+                        </span>
+
+                    </div>
+
+
+
+                    <!-- IDENTITAS SISWA -->
+                    <div class="card-hero">
+
+                        <h3 id="resNamaSiswa">
+                            NAMA SISWA
+                        </h3>
+
+                        <p class="hero-desc">
+                            Berdasarkan karakteristik yang kamu pilih:
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- ESTIMASI PELUANG SNBT -->
+                    <div class="chance-box">
+
+                        <div class="chance-label">
+
+                            <span>
+                                Estimasi Peluang Kelulusan SNBT
+                            </span>
+
+                            <span id="resPercent">
+                                0%
+                            </span>
+
+                        </div>
+
+
+                        <div class="progress-track">
+
+                            <div
+                                class="progress-fill"
+                                id="progressFill">
+                            </div>
+
+                        </div>
+
+
+                        <p class="status-text" id="resStatusText">
+                            Keterangan...
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- REKOMENDASI JURUSAN -->
+                    <div class="recommendation-box">
+
+                        <h4>
+                            🎯 Rekomendasi Jurusan & Kampus Paling Cocok:
+                        </h4>
+
+                        <div
+                            class="match-list"
+                            id="resMatchList">
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- SIMULASI PYTHON -->
+                    <div class="python-console">
+
+                        <div class="console-bar">
+                            🐍 HASIL
+                        </div>
+
+                        <pre id="pythonConsoleLog"></pre>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FILE JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
